@@ -9,11 +9,11 @@
 
 ### 🧠 What I’m Building Now
 
-My work on the **Spider 2.0** benchmarks (ranking #1 in dbt, lite, and snow) proved that AI can master data **'retrieval'** at the highest level. However, true **'insight'** isn't born from retrieval alone; it emerges when data is viewed through a specific perspective built on deep contextual understanding.
+**The problem.** In most organizations, knowledge is trapped. Data is scattered across systems that never quite connect, and the context for *reading* that data — what a number means, how it should be analyzed, why a past decision was made — lives in people's heads and in meetings that leak. Getting an answer still means knowing who to ask and how to query. That doesn't scale, and it doesn't survive the people who leave.
 
-I am now moving beyond the semantic layer to develop an **'Analytic Layer'** capable of capturing the full context of data analysis.
+**What we've built.** **QUVI** lets anyone ask any database a question in plain language and get a trustworthy, analysis-ready answer. Ranking **#1 on the Spider 2.0 benchmarks** (dbt, lite, and snow) proved that AI can master data *retrieval* at the highest level. On top of a **semantic layer** (what the data *means*) we are building an **Analytic Layer** (how it *should be analyzed*) — so the system returns insight, not just rows. It is governed and accurate enough for mission-critical, air-gapped environments like banks and the public sector.
 
-Our goal is to build a mission-critical data system that operates like a **self-driving engine** — where machines autonomously design, reason, and manage the entire analytical lifecycle.
+**Where we're going — the Autonomous Enterprise.** Instead of dragging every system into one warehouse, intelligence goes to where the data already lives, grounds itself in context, and brings the answer back. Knowledge migrates out of human heads into a system anyone can simply *ask* — you share what you know by teaching the system, not by calling a meeting — and analysis flows directly into action. The end state is an organization that designs, reasons, and decides like a **self-driving engine**, with people steering the objectives rather than relaying the information. We're proving it on ourselves first, then bringing it to the institutions that matter most.
 
 ---
 
