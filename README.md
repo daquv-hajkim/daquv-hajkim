@@ -15,8 +15,6 @@
 
 **Where we're going — a data team that has been there since day one.** Today a company builds before it asks: engineers design the warehouse and the pipelines, someone writes down what the data means, and analysts query on top. We want to reverse that order. The company asks, and QUVI answers from the data where it lives; when questions repeat it keeps the results, when a source can't take the load it copies it, when a query is slow it fixes it. Infrastructure appears as questions accumulate instead of being designed up front — the analyst's, the DBA's and the data engineer's work, done by agents behind one boundary. The one thing kept ahead of time is history, because a past the source has overwritten can't be produced later. And the wider the work gets, the more firmly authority stays outside the model: the boundary holds the keys, and people approve what can't be undone.
 
-**Proving it on ourselves — the Autonomous Enterprise.** We run DAQUV as the first instance. One internal agent, **Q-Play**, is the company's front door: code, reviews, deliverables, infrastructure requests and the website all go through it, and it reaches our own data through QUVI. The end state is an organization that reasons and decides like a **self-driving engine**, with people steering the objectives rather than relaying the information — first us, then the institutions that matter most.
-
 ---
 
 # ⚙️ Operating Manual: How to Work with Me
